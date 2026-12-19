@@ -1,7 +1,9 @@
-import { useState, useMemo } from 'react'
+import { useState, useMemo, useEffect } from 'react'
+import { useSearchParams } from 'react-router-dom'
 import { motion } from 'framer-motion'
 import { Megaphone, Clock, CheckCircle2, AlertTriangle, ArrowUpRight, BadgeCheck, Brain, Ticket } from 'lucide-react'
-import { streets, recall, reflect, fmt } from '../lib/memory'
+import { streets, reflect, fmt } from '../lib/memory'
+import { getStreets, getHistory } from '../lib/api'
 
 const TYPES = {
   complaint: { label: 'Complaint', Icon: Megaphone, cls: 'border-amber-400/40 bg-amber-400/10 text-amber-200' },
@@ -15,9 +17,33 @@ const levelCls = { high: 'bg-red-500/20 text-red-200', mid: 'bg-amber-400/20 tex
 const card = 'rounded-2xl border border-white/10 bg-white/5 backdrop-blur p-5 shadow-lg shadow-black/20'
 
 export default function Timeline({ role }) {
-  const [i, setI] = useState(0)
-  const street = streets[i]
-  const events = useMemo(() => recall(street.name), [street])
+  const [params, setParams] = useSearchParams()
+  const [names, setNames] = useState(streets.map(s => s.name))
+  const [events, setEvents] = useState([])
+  const [error, setError] = useState('')
+  const [loading, setLoading] = useState(true)
+  const street = params.get('street') || names[0]
+
+  useEffect(() => {
+    let active = true
+    getStreets().then(list => { if (active) setNames(list) })
+      .catch(() => { if (active) setError('Cannot reach the backend. Start it and refresh this page.') })
+    return () => { active = false }
+  }, [])
+
+  useEffect(() => {
+    let active = true
+    setLoading(true)
+    setError('')
+    setEvents([])
+    getHistory(street).then(list => {
+      if (active) setEvents([...list].sort((a, b) => a.date.localeCompare(b.date) || a.id - b.id))
+    }).catch(() => {
+      if (active) setError('Cannot load history. Make sure the backend is running.')
+    }).finally(() => { if (active) setLoading(false) })
+    return () => { active = false }
+  }, [street])
+
   const r = useMemo(() => reflect(events), [events])
   const latest = [...events].reverse().find(e => e.type === 'complaint')
 
@@ -26,13 +52,17 @@ export default function Timeline({ role }) {
       <h1 className="text-3xl font-extrabold sm:text-4xl">Memory timeline</h1>
       <p className="mt-2 text-slate-300">Viewing as {role}. Pick a street to see what the agent recalls.</p>
       <div className="mt-6 flex flex-wrap gap-2" role="tablist">
-        {streets.map((s, k) => (
-          <button key={s.name} role="tab" aria-selected={k === i} onClick={() => setI(k)}
-            className={'rounded-full border px-4 py-2 text-sm font-medium transition ' + (k === i ? 'border-teal-300 bg-teal-300 text-slate-900' : 'border-white/15 hover:bg-white/10')}>
-            {s.name}
+        {names.map(name => (
+          <button key={name} role="tab" aria-selected={name === street} onClick={() => setParams({ street: name })}
+            className={'rounded-full border px-4 py-2 text-sm font-medium transition ' + (name === street ? 'border-teal-300 bg-teal-300 text-slate-900' : 'border-white/15 hover:bg-white/10')}>
+            {name}
           </button>))}
       </div>
 
+      {error && <p role="alert" className="mt-4 text-red-300">{error}</p>}
+      {loading && <p className="mt-4 text-slate-300">Loading history…</p>}
+      {!loading && !error && !events.length && <p className="mt-4 text-slate-300">No reports found for this location.</p>}
+      {!loading && !error && events.length > 0 && (
       <div className="mt-8 grid gap-6 lg:grid-cols-[340px_1fr]">
         <aside className="space-y-4 lg:sticky lg:top-24 lg:self-start">
           <div className={card + ' opacity-80'}>
@@ -46,11 +76,10 @@ export default function Timeline({ role }) {
             <p className="mt-3 font-bold">Memory used for this decision</p>
             <ul className="mt-2 space-y-1 text-sm text-slate-200">{r.reasons.map(x => <li key={x}>{x}</li>)}</ul>
             <span className={'mt-4 inline-block rounded-full px-3 py-1 text-sm font-semibold ' + levelCls[r.level]}>{r.decision}</span>
-            <p className="mt-3 text-xs text-slate-400">Stub reasoning. TODO: replace with Hindsight reflect.</p>
           </div>
         </aside>
 
-        <ol className="relative space-y-4 border-l border-white/15 pl-6" key={street.name}>
+        <ol className="relative space-y-4 border-l border-white/15 pl-6" key={street}>
           {events.map((e, k) => {
             const T = TYPES[e.type]
             return (
@@ -67,6 +96,7 @@ export default function Timeline({ role }) {
           })}
         </ol>
       </div>
+      )}
     </div>
   )
 }

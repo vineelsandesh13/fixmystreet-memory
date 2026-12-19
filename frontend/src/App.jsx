@@ -3,6 +3,7 @@ import { Routes, Route, NavLink } from 'react-router-dom'
 import { Brain } from 'lucide-react'
 import Landing from './pages/Landing'
 import Timeline from './pages/Timeline'
+import Report from './pages/Report'
 
 export default function App() {
   const [role, setRole] = useState('Citizen')
@@ -14,6 +15,7 @@ export default function App() {
           <NavLink to="/" className="flex items-center gap-2 font-bold"><Brain className="h-5 w-5 text-teal-300" />FixMyStreet Memory</NavLink>
           <div className="flex items-center gap-1">
             <NavLink to="/" end className={link}>Home</NavLink>
+            <NavLink to="/report" className={link}>Report issue</NavLink>
             <NavLink to="/timeline" className={link}>Memory timeline</NavLink>
             <select aria-label="Switch role" value={role} onChange={e => setRole(e.target.value)}
               className="ml-2 rounded-lg border border-white/15 bg-[#12203a] px-2 py-1.5 text-sm">
@@ -22,7 +24,7 @@ export default function App() {
           </div>
         </nav>
       </header>
-      <main><Routes><Route path="/" element={<Landing />} /><Route path="/timeline" element={<Timeline role={role} />} /></Routes></main>
+      <main><Routes><Route path="/" element={<Landing />} /><Route path="/report" element={<Report />} /><Route path="/timeline" element={<Timeline role={role} />} /></Routes></main>
       <footer className="mt-24 border-t border-white/10 py-8 text-center text-sm text-slate-400">FixMyStreet Memory. Built on Hindsight memory for Hyderabad.</footer>
     </>
   )

@@ -30,6 +30,7 @@ export default function Landing() {
           </h1>
           <p className="mt-6 max-w-lg text-lg text-slate-300">Civic tickets close without being fixed because nothing remembers the last one. FixMyStreet Memory keeps every complaint, promise and dispute, and escalates when the record says it should.</p>
           <div className="mt-8 flex flex-wrap gap-3">
+            <Link to="/report" className="inline-flex items-center gap-2 rounded-xl bg-teal-400 px-5 py-3 font-semibold text-slate-900 transition hover:bg-teal-300">Report an issue <ArrowRight className="h-4 w-4" /></Link>
             <Link to="/timeline" className="inline-flex items-center gap-2 rounded-xl bg-teal-400 px-5 py-3 font-semibold text-slate-900 transition hover:bg-teal-300">See the memory timeline <ArrowRight className="h-4 w-4" /></Link>
             <a href="#how" className="rounded-xl border border-white/20 px-5 py-3 font-semibold transition hover:bg-white/10">How it works</a>
           </div>

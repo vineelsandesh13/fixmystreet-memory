@@ -1,0 +1,282 @@
+[
+ {
+  "id": 1,
+  "street": "Ayyappa Society Road",
+  "area": "Madhapur",
+  "category": "pothole",
+  "date": "2026-01-05",
+  "type": "complaint",
+  "text": "Deep pothole near the society arch. Two-wheelers skidding.",
+  "actor": "Ravi K."
+ },
+ {
+  "id": 2,
+  "street": "Ayyappa Society Road",
+  "area": "Madhapur",
+  "category": "pothole",
+  "date": "2026-01-09",
+  "type": "promise",
+  "text": "Ward engineer's office promised a repair by Jan 16.",
+  "actor": "GHMC Ward Office"
+ },
+ {
+  "id": 3,
+  "street": "Ayyappa Society Road",
+  "area": "Madhapur",
+  "category": "pothole",
+  "date": "2026-01-20",
+  "type": "closed",
+  "text": "Ticket marked resolved. No photo attached.",
+  "actor": "GHMC"
+ },
+ {
+  "id": 4,
+  "street": "Ayyappa Society Road",
+  "area": "Madhapur",
+  "category": "pothole",
+  "date": "2026-01-23",
+  "type": "dispute",
+  "text": "Pothole is still there. The patch washed out.",
+  "actor": "3 residents"
+ },
+ {
+  "id": 5,
+  "street": "Ayyappa Society Road",
+  "area": "Madhapur",
+  "category": "pothole",
+  "date": "2026-02-02",
+  "type": "complaint",
+  "text": "Same pothole, wider after the rain.",
+  "actor": "Sneha R."
+ },
+ {
+  "id": 6,
+  "street": "Ayyappa Society Road",
+  "area": "Madhapur",
+  "category": "pothole",
+  "date": "2026-02-05",
+  "type": "promise",
+  "text": "Contractor promised a permanent fix by Feb 15.",
+  "actor": "Sri Sai Infra"
+ },
+ {
+  "id": 7,
+  "street": "Ayyappa Society Road",
+  "area": "Madhapur",
+  "category": "pothole",
+  "date": "2026-02-20",
+  "type": "closed",
+  "text": "Marked resolved after a cold-mix patch.",
+  "actor": "Sri Sai Infra"
+ },
+ {
+  "id": 8,
+  "street": "Ayyappa Society Road",
+  "area": "Madhapur",
+  "category": "pothole",
+  "date": "2026-02-24",
+  "type": "dispute",
+  "text": "Patch broke again within four days.",
+  "actor": "5 residents"
+ },
+ {
+  "id": 9,
+  "street": "Ayyappa Society Road",
+  "area": "Madhapur",
+  "category": "pothole",
+  "date": "2026-03-08",
+  "type": "complaint",
+  "text": "Third report. An auto rickshaw lost a wheel here.",
+  "actor": "Imran S."
+ },
+ {
+  "id": 10,
+  "street": "Ayyappa Society Road",
+  "area": "Madhapur",
+  "category": "pothole",
+  "date": "2026-03-20",
+  "type": "complaint",
+  "text": "Fourth report. Water collects in the hole at night.",
+  "actor": "Kavya M."
+ },
+ {
+  "id": 11,
+  "street": "Ayyappa Society Road",
+  "area": "Madhapur",
+  "category": "pothole",
+  "date": "2026-04-02",
+  "type": "complaint",
+  "text": "Fifth report. Children walk on the road to avoid it.",
+  "actor": "Lakshmi P."
+ },
+ {
+  "id": 12,
+  "street": "Kukatpally Housing Board Road",
+  "area": "Kukatpally",
+  "category": "drain overflow",
+  "date": "2026-06-10",
+  "type": "complaint",
+  "text": "Drain overflowing onto the road near the bus stop.",
+  "actor": "Venkat D."
+ },
+ {
+  "id": 13,
+  "street": "Kukatpally Housing Board Road",
+  "area": "Kukatpally",
+  "category": "drain overflow",
+  "date": "2026-06-12",
+  "type": "promise",
+  "text": "Silt removal promised by Jun 20.",
+  "actor": "Zonal Sanitation"
+ },
+ {
+  "id": 14,
+  "street": "Kukatpally Housing Board Road",
+  "area": "Kukatpally",
+  "category": "drain overflow",
+  "date": "2026-06-25",
+  "type": "closed",
+  "text": "Marked resolved. Drain cleaned.",
+  "actor": "Zonal Sanitation"
+ },
+ {
+  "id": 15,
+  "street": "Kukatpally Housing Board Road",
+  "area": "Kukatpally",
+  "category": "drain overflow",
+  "date": "2026-06-28",
+  "type": "dispute",
+  "text": "Road flooded again after one hour of rain.",
+  "actor": "4 residents"
+ },
+ {
+  "id": 16,
+  "street": "Kukatpally Housing Board Road",
+  "area": "Kukatpally",
+  "category": "drain overflow",
+  "date": "2026-07-14",
+  "type": "complaint",
+  "text": "Sewage on the road again during the monsoon.",
+  "actor": "Anitha G."
+ },
+ {
+  "id": 17,
+  "street": "Kukatpally Housing Board Road",
+  "area": "Kukatpally",
+  "category": "drain overflow",
+  "date": "2026-07-16",
+  "type": "promise",
+  "text": "Engineer promised a culvert inspection by Jul 25.",
+  "actor": "Zonal Engineer"
+ },
+ {
+  "id": 18,
+  "street": "Road No. 12, Banjara Hills",
+  "area": "Banjara Hills",
+  "category": "garbage",
+  "date": "2026-03-03",
+  "type": "complaint",
+  "text": "Garbage point not cleared for five days.",
+  "actor": "Farhan A."
+ },
+ {
+  "id": 19,
+  "street": "Road No. 12, Banjara Hills",
+  "area": "Banjara Hills",
+  "category": "garbage",
+  "date": "2026-03-05",
+  "type": "promise",
+  "text": "Daily pickup promised from Mar 10.",
+  "actor": "Sanitation Contractor"
+ },
+ {
+  "id": 20,
+  "street": "Road No. 12, Banjara Hills",
+  "area": "Banjara Hills",
+  "category": "garbage",
+  "date": "2026-03-25",
+  "type": "complaint",
+  "text": "Pickup stopped after one week.",
+  "actor": "Farhan A."
+ },
+ {
+  "id": 21,
+  "street": "Road No. 12, Banjara Hills",
+  "area": "Banjara Hills",
+  "category": "garbage",
+  "date": "2026-04-12",
+  "type": "complaint",
+  "text": "Garbage point overflowing onto the footpath.",
+  "actor": "Meera J."
+ },
+ {
+  "id": 22,
+  "street": "Road No. 12, Banjara Hills",
+  "area": "Banjara Hills",
+  "category": "garbage",
+  "date": "2026-04-15",
+  "type": "closed",
+  "text": "Marked resolved. Bins replaced.",
+  "actor": "Sanitation Contractor"
+ },
+ {
+  "id": 23,
+  "street": "Road No. 12, Banjara Hills",
+  "area": "Banjara Hills",
+  "category": "garbage",
+  "date": "2026-04-18",
+  "type": "dispute",
+  "text": "Bins replaced but pickup still irregular.",
+  "actor": "3 residents"
+ },
+ {
+  "id": 24,
+  "street": "Sunder Nagar Lane",
+  "area": "Secunderabad",
+  "category": "streetlight",
+  "date": "2026-05-02",
+  "type": "complaint",
+  "text": "Streetlight out at the lane entrance.",
+  "actor": "Prasad N."
+ },
+ {
+  "id": 25,
+  "street": "Sunder Nagar Lane",
+  "area": "Secunderabad",
+  "category": "streetlight",
+  "date": "2026-05-19",
+  "type": "complaint",
+  "text": "Three lights dark. Women avoid the lane after 7 pm.",
+  "actor": "Radhika T."
+ },
+ {
+  "id": 26,
+  "street": "Sunder Nagar Lane",
+  "area": "Secunderabad",
+  "category": "streetlight",
+  "date": "2026-05-21",
+  "type": "promise",
+  "text": "Electrician visit promised by May 28.",
+  "actor": "Electrical Section"
+ },
+ {
+  "id": 27,
+  "street": "Sunder Nagar Lane",
+  "area": "Secunderabad",
+  "category": "streetlight",
+  "date": "2026-05-30",
+  "type": "closed",
+  "text": "Marked resolved. Bulbs replaced.",
+  "actor": "Electrical Section"
+ },
+ {
+  "id": 28,
+  "street": "Sunder Nagar Lane",
+  "area": "Secunderabad",
+  "category": "streetlight",
+  "date": "2026-06-02",
+  "type": "verified",
+  "text": "Residents confirmed all lights working.",
+  "actor": "6 residents"
+ }
+]
